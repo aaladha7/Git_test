@@ -5,6 +5,8 @@
 
 print('I love Git')
 
+#This is a change to our code
+print('I love merging and branching')
 
 
 # git status - where things are in the process, have they been added in the repository? have they been commited?
