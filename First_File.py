@@ -8,7 +8,6 @@ print('I love Git')
 #This is a change to our code
 print('I love merging and branching')
 
-
 # git status - where things are in the process, have they been added in the repository? have they been commited?
 
 # git add First_File.py - adds the file to the staging area
@@ -32,5 +31,7 @@ print('I love merging and branching')
 
 # even this works:
     # git checkout -b new_branch master
-    # it copies the master branch to a new branch called new_branch and switches to it. You can also use git switch -c new_branch master to do the same thing.
+# it copies the master branch to a new branch called new_branch and switches to it. You can also use git switch -c new_branch master to do the same thing.
 
+
+# git merge <branch_name> it merges the branches. But it also automatically merges when you checkout to the other branch once you switch the branch
